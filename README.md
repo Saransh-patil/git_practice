@@ -1,4 +1,4 @@
-Line 2: Added on GitHub to test git pull.
+Line 3: changes done
 # git_practice
 
 welcome saransh
